@@ -18,7 +18,7 @@ Compréhension de documents et questions-réponses sourcées sur 122 articles sc
 Agent et sous-agent d'analyse avec outils, modèle servi avec vLLM, comparaison de configurations (53 % vs 47 % de bugs résolus sur 30 tâches) et FreshSWE-Py : jeu d'évaluation de 663 tâches issues de 33 dépôts Python.
 
 **[bugtrail](https://github.com/zz75da/bugtrail)** — Retrouver les fichiers à corriger depuis un rapport de bug (hackathon Relate by Neo4j)
-Recherche hybride texte + vecteur + graphe, serveur MCP pour Claude Code, GitHub Action. Un fichier corrigé dans le top 5 pour 90 % de 150 bugs SWE-bench, sans appel LLM.
+Recherche hybride texte + vecteur + graphe, serveur MCP pour Claude Code, GitHub Action. Un fichier corrigé dans le top 5 pour 90 % de 150 bugs SWE-bench, sans appel LLM. **[Démo vidéo (1 min 50)](https://www.youtube.com/watch?v=r5ObL7MrFic)**
 
 **[azurobotics](https://github.com/zz75da/azurobotics)** — Plateforme IA & MLOps sur Azure
 Détection d'anomalies sur données synthétiques (F1 de 0.52 à 0.88), pipeline AzureML avec quality gate, MLflow, détection de dérive, Container Apps, CI/CD GitHub Actions, Key Vault.
